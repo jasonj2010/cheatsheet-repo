@@ -35,4 +35,9 @@ This repo is a quick reference for useful Linux and Git commands.
 - Show file: `cat file.txt`
 - Number lines: `cat -n file.txt`
 - Concatenate: `cat a.txt b.txt > all.txt`
+10. ### grep — Search text inside files
+- Basic: `grep "main" *.c`
+- Recursive: `grep -R "TODO" .`
+- Ignore case: `grep -i "error" logfile`
+- With line numbers: `grep -n "init" app.log`
 
