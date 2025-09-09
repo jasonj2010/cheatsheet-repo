@@ -12,4 +12,6 @@ This repo is a quick reference for useful Linux and Git commands.
 - Up one: `cd ..`
 - Home: `cd ~`
 - Previous: `cd -`
+3. ### pwd — Print working directory
+- Absolute path of current directory: `pwd`
 
