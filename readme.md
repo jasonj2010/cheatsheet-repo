@@ -44,4 +44,7 @@ This repo is a quick reference for useful Linux and Git commands.
 - Add execute (user): `chmod u+x script.sh`
 - Numeric mode: `chmod 644 file.txt` (rw-r--r--)
 - Recursive on dir: `chmod -R 755 public/`
+12. ### groups — List groups you belong to
+- Your groups: `groups`
+- Another user: `groups username`
 
