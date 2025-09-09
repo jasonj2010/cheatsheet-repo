@@ -60,4 +60,7 @@ This repo is a quick reference for useful Linux and Git commands.
 16. ### g — Permission class: group
 - Add read for group: `chmod g+r notes.txt`
 - Remove execute for group: `chmod g-x deploy.sh`
+17. ### o — Permission class: others (world)
+- Remove read for others: `chmod o-r secret.txt`
+- Add execute for others (rare): `chmod o+x tool.sh`
 
