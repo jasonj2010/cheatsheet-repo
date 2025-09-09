@@ -50,4 +50,8 @@ This repo is a quick reference for useful Linux and Git commands.
 13. ### rmdir — Remove empty directories
 - Remove empty dir: `rmdir empty_dir`
 - Remove parents if empty: `rmdir -p a/b/c`
+14. ### * — Wildcard (globbing)
+- Match any characters: `ls *.log`
+- With grep: `grep ERROR *.log`
+- Note: shell expands wildcard before the command runs
 
