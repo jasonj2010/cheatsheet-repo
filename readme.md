@@ -72,5 +72,9 @@ This repo is a quick reference for useful Linux and Git commands.
 20. ### x — Permission: execute
 - Make script executable: `chmod +x script.sh`
 - Directories need x to enter: `chmod u+x mydir`
+## Git Commands
+21. ### git init — Initialize a repository
+- Start a repo in current dir: `git init`
+- Or with default branch name: `git init -b main`
 
 
