@@ -66,4 +66,8 @@ This repo is a quick reference for useful Linux and Git commands.
 18. ### r — Permission: read
 - Give read to user: `chmod u+r file.txt`
 - Numeric includes read: `chmod 644 file.txt` (6 = rw-)
+19. ### w — Permission: write
+- Remove write from group: `chmod g-w file.txt`
+- Numeric includes write: `chmod 664 file.txt` (6 = rw-)
+
 
