@@ -83,5 +83,8 @@ This repo is a quick reference for useful Linux and Git commands.
 - Stage a file: `git add readme.md`
 - Stage all tracked/modified: `git add -u`
 - Stage everything (new & modified): `git add .`
+24. ### git commit — Save changes with a message
+- Commit staged: `git commit -m "Add ls examples"`
+- Amend last commit message: `git commit --amend`
 
 
