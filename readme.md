@@ -7,4 +7,9 @@ This repo is a quick reference for useful Linux and Git commands.
 - Long list: `ls -l`
 - Hidden: `ls -la`
 - Human sizes: `ls -lh`
+2. ### cd — Change directory
+- Into folder: `cd projects`
+- Up one: `cd ..`
+- Home: `cd ~`
+- Previous: `cd -`
 
