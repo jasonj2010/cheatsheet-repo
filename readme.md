@@ -63,4 +63,7 @@ This repo is a quick reference for useful Linux and Git commands.
 17. ### o — Permission class: others (world)
 - Remove read for others: `chmod o-r secret.txt`
 - Add execute for others (rare): `chmod o+x tool.sh`
+18. ### r — Permission: read
+- Give read to user: `chmod u+r file.txt`
+- Numeric includes read: `chmod 644 file.txt` (6 = rw-)
 
