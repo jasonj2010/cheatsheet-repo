@@ -47,4 +47,7 @@ This repo is a quick reference for useful Linux and Git commands.
 12. ### groups — List groups you belong to
 - Your groups: `groups`
 - Another user: `groups username`
+13. ### rmdir — Remove empty directories
+- Remove empty dir: `rmdir empty_dir`
+- Remove parents if empty: `rmdir -p a/b/c`
 
