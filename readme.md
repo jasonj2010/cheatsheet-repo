@@ -79,5 +79,9 @@ This repo is a quick reference for useful Linux and Git commands.
 22. ### git status — Show working tree state
 - What changed / staged: `git status`
 - Short form: `git status -s`
+23. ### git add — Stage changes
+- Stage a file: `git add readme.md`
+- Stage all tracked/modified: `git add -u`
+- Stage everything (new & modified): `git add .`
 
 
