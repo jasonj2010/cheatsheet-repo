@@ -40,4 +40,8 @@ This repo is a quick reference for useful Linux and Git commands.
 - Recursive: `grep -R "TODO" .`
 - Ignore case: `grep -i "error" logfile`
 - With line numbers: `grep -n "init" app.log`
+11. ### chmod — Change file permissions
+- Add execute (user): `chmod u+x script.sh`
+- Numeric mode: `chmod 644 file.txt` (rw-r--r--)
+- Recursive on dir: `chmod -R 755 public/`
 
