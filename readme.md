@@ -31,4 +31,8 @@ This repo is a quick reference for useful Linux and Git commands.
 8. ### more — Display file contents (paged)
 - Page through: `more README.md`
 - Tip: `less` often preferred: `less README.md`
+9. ### cat — View/concatenate files
+- Show file: `cat file.txt`
+- Number lines: `cat -n file.txt`
+- Concatenate: `cat a.txt b.txt > all.txt`
 
