@@ -57,4 +57,7 @@ This repo is a quick reference for useful Linux and Git commands.
 15. ### u — Permission class: user (owner)
 - Add execute for user: `chmod u+x script.sh`
 - Remove write for user: `chmod u-w file.txt`
+16. ### g — Permission class: group
+- Add read for group: `chmod g+r notes.txt`
+- Remove execute for group: `chmod g-x deploy.sh`
 
