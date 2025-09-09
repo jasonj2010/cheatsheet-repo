@@ -25,4 +25,7 @@ This repo is a quick reference for useful Linux and Git commands.
 - Copy file: `cp a.txt b.txt`
 - Copy dir recursively: `cp -r src/ backup/`
 - Preserve attrs: `cp -a src/ backup/`
+7. ### mv — Move/rename files
+- Rename: `mv old.txt new.txt`
+- Move to folder: `mv notes.txt docs/`
 
