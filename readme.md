@@ -54,4 +54,7 @@ This repo is a quick reference for useful Linux and Git commands.
 - Match any characters: `ls *.log`
 - With grep: `grep ERROR *.log`
 - Note: shell expands wildcard before the command runs
+15. ### u — Permission class: user (owner)
+- Add execute for user: `chmod u+x script.sh`
+- Remove write for user: `chmod u-w file.txt`
 
