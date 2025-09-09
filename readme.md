@@ -21,4 +21,8 @@ This repo is a quick reference for useful Linux and Git commands.
 - Remove file: `rm file.txt`
 - Recursive dir: `rm -r old_dir`
 - Force + recursive (danger!): `rm -rf build/`
+6. ### cp — Copy files/directories
+- Copy file: `cp a.txt b.txt`
+- Copy dir recursively: `cp -r src/ backup/`
+- Preserve attrs: `cp -a src/ backup/`
 
