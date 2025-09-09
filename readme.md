@@ -76,5 +76,8 @@ This repo is a quick reference for useful Linux and Git commands.
 21. ### git init — Initialize a repository
 - Start a repo in current dir: `git init`
 - Or with default branch name: `git init -b main`
+22. ### git status — Show working tree state
+- What changed / staged: `git status`
+- Short form: `git status -s`
 
 
