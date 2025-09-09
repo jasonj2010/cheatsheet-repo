@@ -28,4 +28,7 @@ This repo is a quick reference for useful Linux and Git commands.
 7. ### mv — Move/rename files
 - Rename: `mv old.txt new.txt`
 - Move to folder: `mv notes.txt docs/`
+8. ### more — Display file contents (paged)
+- Page through: `more README.md`
+- Tip: `less` often preferred: `less README.md`
 
