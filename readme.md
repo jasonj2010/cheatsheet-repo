@@ -69,5 +69,8 @@ This repo is a quick reference for useful Linux and Git commands.
 19. ### w — Permission: write
 - Remove write from group: `chmod g-w file.txt`
 - Numeric includes write: `chmod 664 file.txt` (6 = rw-)
+20. ### x — Permission: execute
+- Make script executable: `chmod +x script.sh`
+- Directories need x to enter: `chmod u+x mydir`
 
 
