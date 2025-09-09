@@ -14,4 +14,7 @@ This repo is a quick reference for useful Linux and Git commands.
 - Previous: `cd -`
 3. ### pwd — Print working directory
 - Absolute path of current directory: `pwd`
+4. ### mkdir — Make a new directory
+- Single dir: `mkdir notes`
+- Nested parents: `mkdir -p a/b/c`
 
