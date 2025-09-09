@@ -86,5 +86,8 @@ This repo is a quick reference for useful Linux and Git commands.
 24. ### git commit — Save changes with a message
 - Commit staged: `git commit -m "Add ls examples"`
 - Amend last commit message: `git commit --amend`
+25. ### git push — Upload commits to remote
+- First push + set upstream: `git push -u origin main`
+- Regular push: `git push`
 
 
