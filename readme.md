@@ -17,4 +17,8 @@ This repo is a quick reference for useful Linux and Git commands.
 4. ### mkdir — Make a new directory
 - Single dir: `mkdir notes`
 - Nested parents: `mkdir -p a/b/c`
+5. ### rm — Remove files
+- Remove file: `rm file.txt`
+- Recursive dir: `rm -r old_dir`
+- Force + recursive (danger!): `rm -rf build/`
 
